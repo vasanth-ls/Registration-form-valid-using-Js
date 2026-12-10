@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    /* linear gradient measn two colour state change aguam to bottom na top to bottm  to left pota left to right */
+    background: linear-gradient(to bottom,purple,teal);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+/* form container */
+/* container measn full antha page so grant parent selection  */
+.container{
+    background-color: white;
+    padding: 60px;
+    width: 300px;
+    border-radius: 30px;
+    
+}
+h1{
+    text-align: center;
+    color: purple;
+}
+label{
+    display: block;
+    font-weight: bold;
+}
+input{
+    width: 300px;
+    /* container orda width ku input width uhh vaikirom antha length input box create aiduam  */
+
+
+    padding: 10px;
+}
+small{
+    
+    color: red;
+    font-size: 12px;
+
+}
+button{
+    
+    width: 50%;
+    
+    margin: 20px auto;
+    /* eippo parent width 100% also button width also 100% remaining 0 px so fully occupy panniruam button 50% reamining 200px eirukuam apo 100 and 100px ku side la left and right edhuam eirukua so auto disply automatically calculated pixel  */
+    /* why i am disply propeties block na 100% apo the calculate te panna mudhiyum inline -block vachu antha element eiruku size the varuam apo athu set aganthu */
+  
+    display: block;
+    padding: 10px;
+    background-color: purple;
+    color: white;
+    border: greenyellow;
+    cursor: pointer;
+    border: none;
+
+}
+button:hover{
+    background-color: greenyellow;
+    color: white;
+}
